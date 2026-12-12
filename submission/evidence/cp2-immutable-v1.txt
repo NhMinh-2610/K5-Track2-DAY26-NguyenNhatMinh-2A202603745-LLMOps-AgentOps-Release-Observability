@@ -1,0 +1,4 @@
+Isolated copy of v1. Temperature changed from 0.2 to 0.4 after init.
+Đã đăng ký v1 (sha256:417e8368e80dc27a) và gắn nhãn production.
+File release/bundles/v1.yaml đã bị sửa sau khi đăng ký: digest sha256:f7dfcfa415aa7535 khác sha256:417e8368e80dc27a trong registry. Version là bất biến — hoàn tác thay đổi và tạo bundle mới.
+Exit code: 1
