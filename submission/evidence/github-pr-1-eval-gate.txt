@@ -1,0 +1,9 @@
+PR: https://github.com/NhMinh-2610/K5-Track2-DAY26-NguyenNhatMinh-2A202603745-LLMOps-AgentOps-Release-Observability/pull/1
+Job: https://github.com/NhMinh-2610/K5-Track2-DAY26-NguyenNhatMinh-2A202603745-LLMOps-AgentOps-Release-Observability/actions/runs/48977338755/job/150641735030
+Conclusion: success
+
+2026-12-12T13:01:48.2954871Z 11 passed in 0.04s
+2026-12-12T13:01:48.3996083Z baseline  v1 sha256:417e8368e80dc27a
+2026-12-12T13:01:48.3998173Z candidate v2.yaml sha256:08ca68c4e99c3cee
+2026-12-12T13:01:48.3999354Z GATE (gate-v1): PASS
+2026-12-12T13:01:48.4000081Z   [OK ] score_drop              -0.1000 <= 0.02

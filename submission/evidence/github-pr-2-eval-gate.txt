@@ -1,0 +1,11 @@
+PR: https://github.com/NhMinh-2610/K5-Track2-DAY26-NguyenNhatMinh-2A202603745-LLMOps-AgentOps-Release-Observability/pull/2
+Job: https://github.com/NhMinh-2610/K5-Track2-DAY26-NguyenNhatMinh-2A202603745-LLMOps-AgentOps-Release-Observability/actions/runs/48977346691/job/150641758860
+Conclusion: failure
+
+2026-12-12T13:01:54.1501328Z 11 passed in 0.05s
+2026-12-12T13:01:54.2708294Z baseline  v2 sha256:08ca68c4e99c3cee
+2026-12-12T13:01:54.2711143Z candidate v3-hotfix.yaml sha256:b20f69ab821b8c73
+2026-12-12T13:01:54.2713595Z GATE (gate-v1): FAIL
+2026-12-12T13:01:54.2715437Z   [X  ] score_drop               0.0500 <= 0.02
+2026-12-12T13:01:54.2717108Z   - score_drop = 0.05 không đạt <= 0.02
+2026-12-12T13:01:54.2822991Z ##[error]Process completed with exit code 1.
