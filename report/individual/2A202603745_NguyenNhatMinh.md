@@ -1,17 +1,15 @@
-# Báo cáo cá nhân · Day26 Release gate — HoVaTen-MSSV
-
-Đổi tên file theo quy tắc `MSSV_HoTen.md`, ví dụ `20241234_NguyenVanAn.md`.
+# Báo cáo cá nhân · Day26 Release gate — Nguyễn Nhật Minh
 
 > Mọi nhận định phải dẫn bằng chứng của chính bạn: trace id, version/digest, metric trong report, dòng audit. Không đưa key hay dữ liệu cá nhân thật vào báo cáo.
 
 ## 1. Thông tin
 
-- Họ tên:
-- MSSV (trùng `student.yaml`):
+- Họ tên: Nguyễn Nhật Minh
+- MSSV (trùng `student.yaml`): `2A202603745`
 - Email:
-- Link repository:
-- Dataset version (in ra khi chạy `eval`):
-- Hệ điều hành / Python:
+- Link repository: [Day26 LLMOps & AgentOps](https://github.com/NhMinh-2610/K5-Track2-DAY26-NguyenNhatMinh-2A202603745-LLMOps-AgentOps-Release-Observability)
+- Dataset version (in ra khi chạy `eval`): `ds-c59e28a9ac`
+- Hệ điều hành / Python: Windows, Python 3.11
 
 ## 2. CP1 — Trace agent ADK
 
@@ -77,5 +75,5 @@
 
 ## 10. Tài liệu tham khảo
 
-- Tài liệu đã dùng:
-- Công cụ AI đã dùng, dùng cho phần nào:
+- Tài liệu đã dùng: [ADK Python Workflow](https://github.com/google/adk-python/blob/main/docs/guides/workflow/workflow/index.md), [Langfuse Python SDK](https://python.reference.langfuse.com/langfuse).
+- Công cụ AI đã dùng: Codex hỗ trợ đọc đặc tả, gợi ý triển khai và cấu hình candidate, chạy thử các checkpoint offline.
