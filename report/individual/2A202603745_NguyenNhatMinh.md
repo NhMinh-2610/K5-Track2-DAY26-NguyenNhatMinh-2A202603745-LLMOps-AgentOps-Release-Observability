@@ -4,7 +4,7 @@
 
 - Họ tên: Nguyễn Nhật Minh
 - MSSV (trùng `student.yaml`): `2A202603745`
-- Email:
+- Email: nnhatminh2610@gmail.com
 - Link repository: [Day26 LLMOps & AgentOps](https://github.com/NhMinh-2610/K5-Track2-DAY26-NguyenNhatMinh-2A202603745-LLMOps-AgentOps-Release-Observability)
 - Dataset version (in ra khi chạy `eval`): `ds-c59e28a9ac`
 - Hệ điều hành / Python: Windows, Python 3.11
@@ -82,8 +82,9 @@
 
 ## 9. Tự đánh giá
 
-- Điểm tự chấm theo `RUBRIC.md` (C1–C6, bonus):
-- Điều bạn học được nhiều nhất:
+Tự đánh giá: Em đã hoàn thành CP1–CP5 và hai phần bonus. Cả 11 test công khai đều đạt, và audit xác nhận production đã quay về v2.
+
+Bài học cá nhân: Em hiểu vì sao phải so candidate với baseline. Hotfix vẫn cho JSON hợp lệ nhưng làm score giảm từ 85% xuống 80%, nên gate đã chặn đúng.
 
 ## 10. Tài liệu tham khảo
 
