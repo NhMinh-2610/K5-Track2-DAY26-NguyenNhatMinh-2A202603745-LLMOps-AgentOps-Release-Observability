@@ -1,7 +1,5 @@
 # Báo cáo cá nhân · Day26 Release gate — Nguyễn Nhật Minh
 
-> Mọi nhận định phải dẫn bằng chứng của chính bạn: trace id, version/digest, metric trong report, dòng audit. Không đưa key hay dữ liệu cá nhân thật vào báo cáo.
-
 ## 1. Thông tin
 
 - Họ tên: Nguyễn Nhật Minh
@@ -14,7 +12,7 @@
 
 ## 2. CP1 — Trace agent ADK
 
-- Trace Example 1 (span tool), Example 2 (tên/tag/metadata), Example 3 (span từng agent), Example 4 (score), mỗi trace ghi trace id + ảnh hoặc link:
+- Bằng chứng tracing
   - Example 1 có span `say_hello`. `b1ef049e1c90c34509ae60a6d91a2dd3`. [Ảnh span tool](../../submission/evidence/cp1-trace-example1.jpg)
   - Example 2 có tên `hello-agent-request`, hai tag `google-adk`, `cookbook` và metadata `example = named-trace`. `f0695e413c74045e763dbdd0dd2111c1`. [Ảnh tag và metadata](../../submission/evidence/cp1-trace-named.jpg)
   - Example 3 có hai agent `researcher` và `writer`. `3eac626be6adde6161140c19809993f9`. [Ảnh workflow](../../submission/evidence/cp1-trace-pipeline.jpg)
@@ -39,7 +37,6 @@
 ## 5. CP4 — Candidate và phát hành
 
 - Prompt v2 bổ sung tiêu chí P1/P2/P3 và điều kiện cho `escalate=true`. Cả priority và escalate tăng từ 70% lên 85% trên cùng tập 20 ticket. [Bundle v2](../../release/bundles/v2.yaml)
-- Metric v1 → v2 (bảng):
 
 | Metric | v1 | v2 |
 |---|---|---|
@@ -71,7 +68,7 @@
 - Phòng ngừa bằng cách bắt buộc check `eval-gate` trước khi merge, gồm các thay đổi tham số như temperature. Cảnh báo khi score giảm quá 2 điểm phần trăm so với baseline sau override.
 - Check `eval-gate` đỏ. [PR #2](https://github.com/NhMinh-2610/K5-Track2-DAY26-NguyenNhatMinh-2A202603745-LLMOps-AgentOps-Release-Observability/pull/2), [ảnh check đỏ](../../submission/evidence/cp5-pr-red.jpg), [log GitHub](../../submission/evidence/github-pr-2-eval-gate.txt)
 
-## 7. Bonus (bỏ trống nếu không làm)
+## 7. Bonus
 
 - B1 — Canary: test bạn tự viết kiểm tra điều gì; vì sao hash ổn định theo session_id vẫn chưa đủ:
   - Test giữ cohort của session đang mở khi tăng tỷ lệ rollout và kiểm tra abort vẫn giữ cohort session cũ trong lúc drain. Hash chỉ giữ nguyên bucket. Nếu so lại bucket với tỷ lệ mới ở mỗi lượt, session có thể đổi cohort. [Test canary](../../tests/test_my_canary.py)
@@ -90,5 +87,5 @@
 
 ## 10. Tài liệu tham khảo
 
-- Tài liệu đã dùng: [ADK Python Workflow](https://github.com/google/adk-python/blob/main/docs/guides/workflow/workflow/index.md), [Langfuse Python SDK](https://python.reference.langfuse.com/langfuse).
-- Công cụ AI đã dùng: Codex hỗ trợ đọc đặc tả, gợi ý triển khai và cấu hình candidate, chạy kiểm thử và trace, chụp bằng chứng và soạn ghi chú kỹ thuật dựa trên kết quả chạy.
+- [ADK Python Workflow](https://github.com/google/adk-python/blob/main/docs/guides/workflow/workflow/index.md), [Langfuse Python SDK](https://python.reference.langfuse.com/langfuse)
+- Hỗ trợ AI bằng Codex trong triển khai, chạy lab, thu bằng chứng và biên tập báo cáo.
